@@ -39,7 +39,7 @@ Each row is a sibling org: what you hand them, what they hand you, and the role 
 
 | Org | You hand them | They hand you | Your nearest counterpart |
 |-----|---------------|---------------|--------------------------|
-| AI Workforce | Clear rules on what may be shared with which tools, and which uses need review, written so people can follow them | How AI is actually being used on the ground, including the shadow uses policy hasn't caught up with | [AI-Augmented Product Manager](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning) |
+| AI Workforce | Clear rules on what may be shared with which tools, and which uses need review, written so people can follow them | How AI is actually being used on the ground, including the shadow uses policy hasn't caught up with | [AI-Augmented Consultant](https://github.com/ai-workforce-curriculum/ai-augmented-consultant-learning) |
 | AI Startup | A defensible position for customers, regulators, and investors, and early warning on uses that would sink the company | The company's risk appetite, target markets, and customer commitments that set the compliance bar | [Startup Operations & Governance](https://github.com/ai-startup-curriculum/startup-operations-governance-curriculum) |
 | AI Engineering | Risk tiers, guardrail requirements, and red-team findings to fix before (and after) launch | System descriptions, eval results, and guardrail designs for each AI feature, plus incident reports when something goes wrong | [Forward Deployed AI Engineer](https://github.com/ai-engineering-curriculum/forward-deployed-engineer-learning) |
 | ML Engineering | Data-use rules, documentation standards, and the risk-based evaluation bar a model must clear | Data provenance, model cards, training-data documentation, and evaluation results they can audit | [Training Pipeline Engineer](https://github.com/ml-engineering-curriculum/training-pipeline-engineer-learning) |
@@ -47,7 +47,7 @@ Each row is a sibling org: what you hand them, what they hand you, and the role 
 
 ## Your ladder
 
-- **Before this role:** [AI Privacy Engineer](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning)
+- **Before this role:** [AI Agent Governance Engineer](https://github.com/ai-governance-curriculum/ai-agent-governance-engineer-learning), [AI Privacy Engineer](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning)
 - **Alongside it (same level):** [AI Assurance Engineer](https://github.com/ai-governance-curriculum/ai-evaluation-engineer-learning)
 - **After this role:** [Agentic Safety & Red-Team Engineer](https://github.com/ai-governance-curriculum/agentic-safety-engineer-learning)
 
